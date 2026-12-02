@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samsung Store — Galaxy phones, tablets, watches and more</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">SAMSUNG <span>Store</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Meet the Galaxy range.</h1>
+          <p class="lead">Phones, tablets, wearables and earbuds  from Samsung, all in one place.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop all products</a>
+            <a href="#featured" class="btn btn-ghost">See top picks</a>
+          </div>
+        </div>
+        <div class="hero-art">
+  <img class="hero-img hero-phone" src="images/s25-ultra.jpg" alt="Galaxy S25 Ultra">
+  <img class="hero-img hero-tab" src="images/tab-s9-ultra.jpg" alt="Galaxy Tab S9 Ultra">
+  <img class="hero-img hero-watch" src="images/watch7.jpg" alt="Galaxy Watch7">
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Free delivery</strong><span>On orders over $500</span></div>
+        <div><strong>1-year warranty</strong><span>On every device</span></div>
+        <div><strong>Trade-in offers</strong><span>Swap your old phone</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Top picks</h2>
+          <a href="shop.html" class="link">View all</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by category</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+  <div class="container about">
+    <h2>About Samsung Shop</h2>
+    <p>Samsung Shop is an online store for Galaxy devices. We bring phones, tablets, smartwatches and earbuds together in one easy place, so you can compare options and find the right device without the hassle.</p>
+    <div class="about-points">
+      <div>
+        <strong>Easy browsing</strong>
+        <span>Filter by category, search by name and sort by price to find what you need quickly.</span>
+      </div>
+      <div>
+        <strong>Clear details</strong>
+        <span>Every product shows its key specs and a short description, so you know what you're buying.</span>
+      </div>
+      <div>
+        <strong>Simple cart</strong>
+        <span>Add items as you browse. Your cart is saved on your device, so it's still there when you come back.</span>
+      </div>
+    </div>
+    <p class="about-note">Samsung Shop is a student project and is not affiliated with Samsung. Prices are sample values.</p>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-brand">Samsung Shop</p>
+    <p class="footer-copy">&copy; <span id="year"></span> Samsung Store. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
